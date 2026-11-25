@@ -148,4 +148,5 @@ The [fiches](fiches/README.md) folder has the summary sheet of every chapter, th
 
 ## Licence
 
-The code is under the MIT licence: see [LICENSE](LICENSE). The book's text is not part of this repository.
+- **Code**: MIT licence (see `LICENSE`). Reuse it freely in your own projects.
+- **Written material** (solutions, corrections, READMEs, guides, documents and data files): © 2026 Mohamed Miled, all rights reserved, like the book *I Finally Understand Object-Oriented Programming in C++*. Read it and study with it; do not copy, republish or sell it (see `LICENSE-TEXT.md`).

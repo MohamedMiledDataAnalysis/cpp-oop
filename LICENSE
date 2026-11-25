@@ -1,3 +1,10 @@
+Scope: this MIT licence covers the source code of this repository only: C++
+(.cpp, .h), CMake, and the code blocks inside the Markdown files. In this
+licence, "the Software" means that code alone. The written material of the
+repository is not covered: see LICENSE-TEXT.md.
+
+--------------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 Mohamed Miled
