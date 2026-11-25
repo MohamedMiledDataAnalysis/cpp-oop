@@ -1,0 +1,5 @@
+acquire 100
+release 100
+acquire 100
+bad input
+release 100

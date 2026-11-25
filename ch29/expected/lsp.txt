@@ -1,0 +1,2 @@
+banner area 20
+banner area 4

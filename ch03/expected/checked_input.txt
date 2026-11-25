@@ -1,0 +1,1 @@
+Age: Please type a whole number: age = 12

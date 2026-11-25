@@ -1,0 +1,2 @@
+Ana 15, Mia 15, Ben 12, Tom 9,
+first best: Ana

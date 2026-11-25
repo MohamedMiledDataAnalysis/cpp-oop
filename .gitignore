@@ -1,0 +1,20 @@
+# build folders
+build/
+out/
+cmake-build-*/
+# editors
+.vscode/
+.vs/
+.idea/
+*.swp
+# compiled files made by hand in the chapter folders
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+a.out
+.DS_Store
+# the book itself is not part of this repository
+*.pdf
+*.epub

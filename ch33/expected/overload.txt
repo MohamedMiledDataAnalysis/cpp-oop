@@ -1,0 +1,3 @@
+whole number 7
+decimal number 2.500000
+text "hi"

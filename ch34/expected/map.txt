@@ -1,0 +1,4 @@
+3 pupils
+Ben: 12
+Mia: 15
+Tom: 11

@@ -1,0 +1,9 @@
+refused: insufficient funds
+refused: no account 9999
+Account 1001 (Ana)
+  deposit: £250.00
+  transfer to 1002: -£75.50
+  balance: £174.50
+Account 1002 (Ben)
+  transfer from 1001: £75.50
+  balance: £75.50

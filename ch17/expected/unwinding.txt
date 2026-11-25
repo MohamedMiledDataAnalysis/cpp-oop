@@ -1,0 +1,6 @@
+lock accounts
+updated
+unlock accounts
+lock accounts
+unlock accounts
+error: negative value

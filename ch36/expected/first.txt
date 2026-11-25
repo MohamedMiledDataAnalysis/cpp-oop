@@ -1,0 +1,4 @@
+9 9 12 15 17
+15 at position 3
+nines: 2
+total 62, range 9-17

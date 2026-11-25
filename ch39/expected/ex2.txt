@@ -1,0 +1,3 @@
+fish swims
+duck floats
+dog walks

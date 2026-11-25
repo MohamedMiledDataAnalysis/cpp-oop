@@ -1,0 +1,4 @@
+f starts
+g starts
+f gets 20
+main gets 21

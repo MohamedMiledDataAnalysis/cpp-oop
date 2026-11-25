@@ -1,0 +1,10 @@
+  make a
+1. initialise
+  copy -> a'
+2. by value
+  copy -> a'
+  drop a'
+3. by reference
+end
+  drop a'
+  drop a

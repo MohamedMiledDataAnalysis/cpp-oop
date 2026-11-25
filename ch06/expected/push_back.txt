@@ -1,0 +1,3 @@
+0 items
+3 items, first is bread
+2 items, last is milk

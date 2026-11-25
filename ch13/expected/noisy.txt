@@ -1,0 +1,9 @@
+start
+  + outer
+  + a
+  + b
+inner block ends
+  - b
+  - a
+main ends
+  - outer

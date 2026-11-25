@@ -1,0 +1,2 @@
+reserved, free 2
+payment failed, free 3

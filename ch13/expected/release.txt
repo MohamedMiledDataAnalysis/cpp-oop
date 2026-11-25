@@ -1,0 +1,4 @@
+during work: 2
+after work: 0
+in block: 1
+after block: 0

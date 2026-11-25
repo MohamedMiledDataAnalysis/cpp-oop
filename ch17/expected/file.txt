@@ -1,0 +1,2 @@
+[Sales: 120]
+[Returns: 4]

@@ -1,0 +1,3 @@
+screen: 80
+screen: 130
+alerts: 1

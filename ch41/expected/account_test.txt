@@ -1,0 +1,14 @@
+===============================================================================
+account_test.cpp:29:
+TEST CASE:  withdrawing the whole balance is allowed
+
+account_test.cpp:33: ERROR: CHECK( a.withdraw(100) ) is NOT correct!
+  values: CHECK( false )
+
+account_test.cpp:34: ERROR: CHECK( a.balance() == 0 ) is NOT correct!
+  values: CHECK( 100 == 0 )
+
+===============================================================================
+[doctest] test cases: 2 | 1 passed | 1 failed | 0 skipped
+[doctest] assertions: 4 | 2 passed | 2 failed |
+[doctest] Status: FAILURE!

@@ -1,0 +1,4 @@
+total = 12
+price = 10
+total = 12
+total = 13

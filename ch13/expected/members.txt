@@ -1,0 +1,7 @@
+  + engine
+  + wheels
+  + Car (body)
+using the car
+  - Car (body)
+  - wheels
+  - engine

@@ -1,0 +1,2 @@
+rectangle 6
+line 0

@@ -1,0 +1,2 @@
+rent: logging the failure
+insufficient funds, short by 300

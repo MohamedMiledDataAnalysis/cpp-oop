@@ -1,0 +1,14 @@
+1. temporary
+  + temp
+  - temp
+  copied temp
+2. vector
+  + v0
+  + v1
+  vector goes out of scope
+  - v0
+  - v1
+3. heap
+  + heap
+  - heap
+end

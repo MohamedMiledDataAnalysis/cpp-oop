@@ -1,0 +1,19 @@
+#include <iostream>
+
+class Temperature {
+public:
+    virtual ~Temperature() = default;
+    virtual double value() const = 0;
+};
+
+class Celsius final : public Temperature {
+public:
+    double value() const override { return 21.5; }
+};
+
+int main()
+{
+    Celsius c;
+    const Temperature& t = c;
+    std::cout << t.value() << "\n";
+}

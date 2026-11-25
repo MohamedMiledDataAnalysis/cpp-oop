@@ -1,0 +1,2 @@
+inside: n = 6
+after: x = 5

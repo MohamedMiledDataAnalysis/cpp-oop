@@ -1,0 +1,6 @@
+delete beach.jpg
+owners: 3
+owners: 2
+album cleared
+delete beach.jpg
+end

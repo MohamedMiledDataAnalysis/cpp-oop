@@ -1,0 +1,3 @@
+Hello, world!
+My name is Sam.
+I am learning C++.
