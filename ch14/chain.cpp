@@ -19,15 +19,15 @@ private:
 
 void report(const Playlist& p)
 {
-    std::cout << p.size() << " songs, has Uphill: "
-              << std::boolalpha << p.contains("Uphill")
+    std::cout << p.size() << " songs, has Seventh Hill: "
+              << std::boolalpha << p.contains("Seventh Hill")
               << "\n";
 }
 
 int main()
 {
     Playlist run;
-    run.add("Fast Feet");
-    run.add("Uphill");
+    run.add("Copper Stairs");
+    run.add("Seventh Hill");
     report(run);
 }

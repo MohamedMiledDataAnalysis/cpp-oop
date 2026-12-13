@@ -5,6 +5,6 @@
 int main()
 {
     std::ostringstream loans;
-    loans << "978-0441" << '|' << 1 << '|' << 15 << '\n';
+    loans << "B-0441" << '|' << 1 << '|' << 15 << '\n';
     std::cout << loans.str();
 }

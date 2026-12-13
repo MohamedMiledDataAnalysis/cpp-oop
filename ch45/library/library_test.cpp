@@ -6,10 +6,10 @@
 Library sample()
 {
     Library lib;
-    lib.add_book({"1", "Dune", "Herbert", 1965});
-    lib.add_book({"2", "Emma", "Austen", 1815});
-    lib.add_book({"3", "Ivanhoe", "Scott", 1819});
-    lib.add_book({"4", "Kim", "Kipling", 1901});
+    lib.add_book({"1", "Brindlecote", "Corvath", 1965});
+    lib.add_book({"2", "Glassreach", "Brennick", 1815});
+    lib.add_book({"3", "Larkmere", "Velloran", 1819});
+    lib.add_book({"4", "Morrowfield", "Halvane", 1901});
     lib.add_member("Ana");
     lib.add_member("Ben");
     return lib;
@@ -52,7 +52,7 @@ TEST_CASE("returning frees the book")
 TEST_CASE("searches")
 {
     Library lib = sample();
-    std::vector<std::string> expected{"Emma"};
-    CHECK(titles_by(lib, "Austen") == expected);
-    CHECK(titles_containing(lib, "an").size() == 1);
+    std::vector<std::string> expected{"Glassreach"};
+    CHECK(titles_by(lib, "Brennick") == expected);
+    CHECK(titles_containing(lib, "ark").size() == 1);
 }

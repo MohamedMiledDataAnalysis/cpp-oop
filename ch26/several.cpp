@@ -15,7 +15,7 @@ public:
 
 class Book : public Printable, public Priced {
 public:
-    std::string to_text() const override { return "Dune"; }
+    std::string to_text() const override { return "Brindlecote"; }
     double price() const override { return 9.5; }
 };
 

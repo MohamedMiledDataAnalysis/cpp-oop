@@ -16,8 +16,8 @@ std::vector<std::string> held_by(const Library& lib, int member_id)
 int main()
 {
     Library lib;
-    lib.add_book({"1", "Dune", "Herbert", 1965});
-    lib.add_book({"2", "Emma", "Austen", 1815});
+    lib.add_book({"1", "Brindlecote", "Corvath", 1965});
+    lib.add_book({"2", "Glassreach", "Brennick", 1815});
     int ana = lib.add_member("Ana");
     lib.borrow(ana, "2", 1);
     for (const auto& t : held_by(lib, ana)) {

@@ -72,7 +72,7 @@ private:
 
 int main()
 {
-    Screening s{"Dune", "20:00"};
+    Screening s{"Brindlecote", "20:00"};
     int r1 = s.book("Ana", {{'C', 4}, {'C', 5}});
     int r2 = s.book("Ben", {{'C', 5}, {'C', 6}});    // C5 taken
     std::cout << r1 << " " << r2 << " " << s.free_seats() << "\n";

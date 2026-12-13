@@ -16,8 +16,8 @@ private:
 int main()
 {
     Playlist p;
-    p.add("Uphill");
-    p.add("Sprint");
+    p.add("Seventh Hill");
+    p.add("Lantern Bend");
     for (std::string& s : p) { s += "!"; }
     const Playlist& view = p;
     for (const std::string& s : view) { std::cout << s << " "; }

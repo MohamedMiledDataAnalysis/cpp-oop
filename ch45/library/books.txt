@@ -1,3 +1,3 @@
-978-0141|Emma|Austen|1815
-978-0143|Persuasion|Austen|1817
-978-0441|Dune|Herbert|1965
+B-0141|Glassreach|Brennick|1815
+B-0143|Saltmere|Brennick|1817
+B-0441|Brindlecote|Corvath|1965

@@ -21,9 +21,9 @@ std::vector<std::string> titles_from(const Library& lib,
 int main()
 {
     Library lib;
-    lib.add_book({"1", "Kim", "Kipling", 1901});
-    lib.add_book({"2", "Emma", "Austen", 1815});
-    lib.add_book({"3", "Ivanhoe", "Scott", 1819});
+    lib.add_book({"1", "Morrowfield", "Halvane", 1901});
+    lib.add_book({"2", "Glassreach", "Brennick", 1815});
+    lib.add_book({"3", "Larkmere", "Velloran", 1819});
     for (const auto& t : titles_from(lib, 1800, 1850)) {
         std::cout << t << "\n";
     }

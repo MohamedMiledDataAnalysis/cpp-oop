@@ -22,7 +22,7 @@ private:
 int main()
 {
     Shelf s;
-    s.add("Dune");
+    s.add("Brindlecote");
     s.book(0) += " (2nd ed.)";          // non-const version
     const Shelf& view = s;
     std::cout << view.book(0) << "\n";  // const version

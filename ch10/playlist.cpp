@@ -39,7 +39,7 @@ int main()
 {
     Playlist run;
     run.name = "Running";
-    run.add("Fast Feet", 185);
-    run.add("Uphill", 240);
+    run.add("Copper Stairs", 185);
+    run.add("Seventh Hill", 240);
     run.print();
 }

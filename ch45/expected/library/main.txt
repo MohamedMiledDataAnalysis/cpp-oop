@@ -1,6 +1,6 @@
-refused: 978-0441 is on loan
-Austen: Emma
-Austen: Persuasion
-overdue on day 16: Dune
-Dune on loan: false
+refused: B-0441 is on loan
+Brennick: Glassreach
+Brennick: Saltmere
+overdue on day 16: Brindlecote
+Brindlecote on loan: false
 3 books reloaded
